@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1350" viewBox="0 0 1440 1350" role="img" aria-labelledby="title desc">
+<title id="title">Сервис бронирования переговорных на Bubble</title>
+<desc id="desc">Три страницы, механизмы Bubble, связанные сущности User Booking Room и внешнее транзакционное ядро. Все прикладные элементы являются проектными решениями.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#536780"/></marker></defs>
+<rect x="0" y="0" width="1440" height="1350" rx="0" fill="#f8fafc" stroke="#f8fafc"/>
+<text x="48" y="54" font-family="Arial, sans-serif" font-size="36" font-weight="700" fill="#142d4e">Бронирование переговорных</text>
+<text x="48" y="88" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#536780">Вариант 7 · Bubble + внешнее ядро · логическая модель продукта</text>
+<text x="48" y="122" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536780">Проектное решение. Не схема внутренних серверов Bubble. Приложение не развёрнуто.</text>
+<rect x="48" y="151" width="1344" height="90" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="68" y="184" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">Сотрудник / администратор</text>
+<text x="68" y="215" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Выбирает комнату и время · просматривает свои брони · управляет справочником в рамках роли</text>
+<rect x="32" y="282" width="1376" height="780" rx="20" fill="#ffffff" stroke="#b8c5d5"/>
+<text x="55" y="316" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#405776">ПРОДУКТ НА BUBBLE</text>
+<rect x="55" y="345" width="420" height="130" rx="14" fill="#eaf2ff" stroke="#cbd5e1"/>
+<text x="75" y="378" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">Переговорные</text>
+<text x="75" y="409" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Список Room · фильтры</text>
+<text x="75" y="434" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Форма интервала · запрос брони</text>
+<rect x="510" y="345" width="420" height="130" rx="14" fill="#eaf2ff" stroke="#cbd5e1"/>
+<text x="530" y="378" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">Мои бронирования</text>
+<text x="530" y="409" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Список Booking · время сверки</text>
+<text x="530" y="434" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Статус · отмена своей брони</text>
+<rect x="965" y="345" width="420" height="130" rx="14" fill="#eaf2ff" stroke="#cbd5e1"/>
+<text x="985" y="378" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">Управление комнатами</text>
+<text x="985" y="409" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Справочник Room</text>
+<text x="985" y="434" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Доступ администратора</text>
+<polyline points="720,241 720,275 265,275 265,345" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="70" y="267" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">открыть страницу</text>
+<polyline points="720,275 720,345" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="720,275 1175,275 1175,345" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="55" y="545" width="875" height="135" rx="14" fill="#e6f4ed" stroke="#cbd5e1"/>
+<text x="75" y="578" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">Механизмы Bubble: учётная запись, workflows, Privacy rules</text>
+<text x="75" y="609" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Проектные настройки: права · проверка параметров · обработка ответа</text>
+<text x="75" y="634" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Только подтверждённый ответ ядра меняет результат бронирования</text>
+<rect x="965" y="545" width="420" height="135" rx="14" fill="#e6f4ed" stroke="#cbd5e1"/>
+<text x="985" y="578" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">API Connector</text>
+<text x="985" y="609" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Серверные запросы и ответы</text>
+<text x="985" y="634" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Защищённая авторизация</text>
+<polyline points="265,475 265,545" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="280" y="512" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">действие</text>
+<polyline points="720,475 720,545" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="730" y="512" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">сверка / отмена</text>
+<polyline points="1175,475 1175,545" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1185" y="512" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">изменение</text>
+<polyline points="930,595 965,595" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<polyline points="965,640 930,640" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="55" y="737" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#6a5687">СУЩНОСТИ ПРОДУКТА В BUBBLE</text>
+<rect x="55" y="775" width="420" height="150" rx="14" fill="#f0ebfa" stroke="#cbd5e1"/>
+<text x="75" y="808" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">User</text>
+<text x="75" y="839" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">display_name · role · is_active</text>
+<text x="75" y="864" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Текущая учётная запись</text>
+<text x="75" y="889" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Назначение роли защищено</text>
+<rect x="510" y="775" width="420" height="150" rx="14" fill="#f0ebfa" stroke="#cbd5e1"/>
+<text x="530" y="808" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">Booking — отображаемая копия</text>
+<text x="530" y="839" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">room → Room · owner → User</text>
+<text x="530" y="864" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">start_at · end_at · status</text>
+<text x="530" y="889" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">external_id · request_id · synced_at</text>
+<rect x="965" y="775" width="420" height="150" rx="14" fill="#f0ebfa" stroke="#cbd5e1"/>
+<text x="985" y="808" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">Room — справочник</text>
+<text x="985" y="839" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">external_id · name · capacity</text>
+<text x="985" y="864" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">location · is_active · photo</text>
+<text x="985" y="889" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Сверяется с ядром</text>
+<polyline points="265,775 265,680" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="60" y="713" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">контекст пользователя</text>
+<polyline points="720,680 720,775" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="725" y="713" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">читать / обновлять копию</text>
+<polyline points="1175,680 1175,775" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1184" y="713" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">сверять справочник</text>
+<polyline points="510,850 475,850" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="486" y="831" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#6a5687">N:1</text>
+<polyline points="930,850 965,850" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="938" y="831" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#6a5687">N:1</text>
+<text x="55" y="979" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#67517c">Копия Booking помогает показывать результат. Она не доказывает свободное время.</text>
+<text x="55" y="1013" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#536780">Список своих броней читает Booking + Room через настроенные правила доступа и workflows.</text>
+<rect x="55" y="1140" width="1330" height="150" rx="14" fill="#fff0dd" stroke="#cbd5e1"/>
+<text x="75" y="1173" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#172b46">ВНЕШНЕЕ ЯДРО БРОНИРОВАНИЯ — проектируемый сервис</text>
+<text x="75" y="1204" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">API → проверка пользователя и комнаты → транзакция по комнате → подтверждение / конфликт</text>
+<text x="75" y="1229" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">Собственные данные Room и Booking — источник истины; request_id защищает от дублей</text>
+<text x="75" y="1254" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#172b46">При тайм-ауте: unknown → запрос результата по тому же request_id → обновление копии</text>
+<polyline points="1372,680 1400,680 1400,1100 1200,1100 1200,1140" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="830" y="1090" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">room_id · user_id · интервал · request_id</text>
+<polyline points="70,1140 20,1140 20,700 55,700 55,680" fill="none" stroke="#536780" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="70" y="1110" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#425671">ответ: booking_id / статус / конфликт</text>
+<text x="55" y="1326" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#536780">Синий — страницы   •   Зелёный — механизмы Bubble   •   Фиолетовый — данные   •   Оранжевый — внешнее ядро</text>
+</svg>
