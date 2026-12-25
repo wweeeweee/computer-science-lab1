@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1160" viewBox="0 0 900 1160" font-family="Arial" text-anchor="middle"><rect width="900" height="1160" fill="white"/>
+<text x="335" y="46.24" fill="#16324A" font-size="28" font-weight="700">Правило правой руки</text>
+<rect x="205" y="79" width="260" height="52" rx="26" fill="#C8F6E8" stroke="#16324A" stroke-width="1.5"/>
+<text x="335" y="110.61" fill="#16324A" font-size="17" font-weight="700">Старт  /  Чтение карты</text>
+<polyline points="335,166 530,214 335,262 140,214 335,166" fill="#FFF1CA" stroke="#16324A" stroke-width="1.7"/>
+<text x="335" y="219.61" fill="#16324A" font-size="17" font-weight="700">Формат корректен?</text>
+<polyline points="530,214 642,214" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="642,214 632,218 632,210 642,214" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<text x="583" y="202.95" fill="#16324A" font-size="15" font-weight="400">нет</text>
+<rect x="642" y="188" width="204" height="52" rx="26" fill="#FFE3DB" stroke="#16324A" stroke-width="1.5"/>
+<text x="744" y="219.61" fill="#16324A" font-size="17" font-weight="700">Ошибка ввода</text>
+<text x="361" y="278.95" fill="#16324A" font-size="15" font-weight="400">да</text>
+<rect x="136" y="301" width="398" height="52" rx="6" fill="#E4EFFD" stroke="#16324A" stroke-width="1.5"/>
+<text x="335" y="332.61" fill="#16324A" font-size="17" font-weight="400">S, восток  •  путь [S]  •  0 проверок</text>
+<polyline points="335,392 530,440 335,488 140,440 335,392" fill="#FFF1CA" stroke="#16324A" stroke-width="1.7"/>
+<text x="335" y="445.61" fill="#16324A" font-size="17" font-weight="700">Цель достигнута?</text>
+<polyline points="530,440 642,440" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="642,440 632,444 632,436 642,440" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<text x="583" y="428.95" fill="#16324A" font-size="15" font-weight="400">да</text>
+<rect x="642" y="414" width="204" height="52" rx="26" fill="#C8F6E8" stroke="#16324A" stroke-width="1.5"/>
+<text x="744" y="445.61" fill="#16324A" font-size="17" font-weight="700">found</text>
+<text x="361" y="504.95" fill="#16324A" font-size="15" font-weight="400">нет</text>
+<polyline points="335,532 530,580 335,628 140,580 335,532" fill="#FFF1CA" stroke="#16324A" stroke-width="1.7"/>
+<text x="335" y="585.61" fill="#16324A" font-size="17" font-weight="700">Повтор (ряд, столбец, курс)?</text>
+<polyline points="530,580 642,580" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="642,580 632,584 632,576 642,580" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<text x="583" y="568.95" fill="#16324A" font-size="15" font-weight="400">да</text>
+<rect x="642" y="554" width="204" height="52" rx="26" fill="#FFE3DB" stroke="#16324A" stroke-width="1.5"/>
+<text x="744" y="585.61" fill="#16324A" font-size="17" font-weight="700">cycle</text>
+<text x="361" y="644.95" fill="#16324A" font-size="15" font-weight="400">нет</text>
+<rect x="125" y="669" width="420" height="52" rx="6" fill="#E4EFFD" stroke="#16324A" stroke-width="1.5"/>
+<text x="335" y="700.61" fill="#16324A" font-size="17" font-weight="400">Запомнить состояние и начать выбор хода</text>
+<text x="335" y="746.28" fill="#16324A" font-size="16" font-weight="400">Направо → прямо → налево → назад</text>
+<polyline points="335,777 530,825 335,873 140,825 335,777" fill="#FFF1CA" stroke="#16324A" stroke-width="1.7"/>
+<text x="335" y="830.61" fill="#16324A" font-size="17" font-weight="700">Остались направления?</text>
+<polyline points="530,825 642,825" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="642,825 632,829 632,821 642,825" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<text x="583" y="813.95" fill="#16324A" font-size="15" font-weight="400">нет</text>
+<rect x="642" y="799" width="204" height="52" rx="26" fill="#FFE3DB" stroke="#16324A" stroke-width="1.5"/>
+<text x="744" y="830.61" fill="#16324A" font-size="17" font-weight="700">trapped</text>
+<text x="361" y="889.95" fill="#16324A" font-size="15" font-weight="400">да</text>
+<rect x="125" y="912" width="420" height="52" rx="6" fill="#E4EFFD" stroke="#16324A" stroke-width="1.5"/>
+<text x="335" y="943.61" fill="#16324A" font-size="17" font-weight="400">Взять следующий ход, прибавить 1 к checks</text>
+<polyline points="335,993 530,1041 335,1089 140,1041 335,993" fill="#FFF1CA" stroke="#16324A" stroke-width="1.7"/>
+<text x="335" y="1046.61" fill="#16324A" font-size="17" font-weight="700">Клетка свободна?</text>
+<rect x="571" y="1015" width="296" height="52" rx="6" fill="#E4EFFD" stroke="#16324A" stroke-width="1.5"/>
+<text x="719" y="1046.61" fill="#16324A" font-size="17" font-weight="400">Шаг, новый курс, запись пути</text>
+<polyline points="530,1041 571,1041" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="571,1041 561,1045 561,1037 571,1041" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<text x="550" y="1028.95" fill="#16324A" font-size="15" font-weight="400">да</text>
+<polyline points="140,1041 84,1041 84,825 140,825" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="140,825 130,829 130,821 140,825" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<text x="112" y="1028.95" fill="#16324A" font-size="15" font-weight="400">нет</text>
+<polyline points="719,1067 719,1123 35,1123 35,440 140,440" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="140,440 130,444 130,436 140,440" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,131 335,166" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,166 339,156 331,156 335,166" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,262 335,301" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,301 339,291 331,291 335,301" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,353 335,392" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,392 339,382 331,382 335,392" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,488 335,532" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,532 339,522 331,522 335,532" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,628 335,669" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,669 339,659 331,659 335,669" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,754 335,777" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,777 339,767 331,767 335,777" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,873 335,912" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,912 339,902 331,902 335,912" fill="#16324A" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,964 335,993" fill="none" stroke="#16324A" stroke-width="1.7"/>
+<polyline points="335,993 339,983 331,983 335,993" fill="#16324A" stroke="#16324A" stroke-width="1.7"/></svg>
